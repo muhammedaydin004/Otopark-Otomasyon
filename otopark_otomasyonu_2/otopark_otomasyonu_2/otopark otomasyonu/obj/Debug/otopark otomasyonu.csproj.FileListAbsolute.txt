@@ -1,0 +1,41 @@
+C:\Users\Hp\source\repos\otopark otomasyonu\otopark otomasyonu\bin\Debug\otopark otomasyonu.exe.config
+C:\Users\Hp\source\repos\otopark otomasyonu\otopark otomasyonu\bin\Debug\otopark otomasyonu.exe
+C:\Users\Hp\source\repos\otopark otomasyonu\otopark otomasyonu\bin\Debug\otopark otomasyonu.pdb
+C:\Users\Hp\source\repos\otopark otomasyonu\otopark otomasyonu\obj\Debug\otopark otomasyonu.csproj.AssemblyReference.cache
+C:\Users\Hp\source\repos\otopark otomasyonu\otopark otomasyonu\obj\Debug\otopark_otomasyonu.Form1.resources
+C:\Users\Hp\source\repos\otopark otomasyonu\otopark otomasyonu\obj\Debug\otopark_otomasyonu.frmAraçOtoparkYerleri.resources
+C:\Users\Hp\source\repos\otopark otomasyonu\otopark otomasyonu\obj\Debug\otopark_otomasyonu.Properties.Resources.resources
+C:\Users\Hp\source\repos\otopark otomasyonu\otopark otomasyonu\obj\Debug\otopark otomasyonu.csproj.GenerateResource.cache
+C:\Users\Hp\source\repos\otopark otomasyonu\otopark otomasyonu\obj\Debug\otopark otomasyonu.csproj.CoreCompileInputs.cache
+C:\Users\Hp\source\repos\otopark otomasyonu\otopark otomasyonu\obj\Debug\otopark otomasyonu.exe
+C:\Users\Hp\source\repos\otopark otomasyonu\otopark otomasyonu\obj\Debug\otopark otomasyonu.pdb
+C:\Users\Hp\source\repos\otopark otomasyonu\otopark otomasyonu\obj\Debug\otopark_otomasyonu.frmAraçOtoparkKaydı.resources
+C:\Users\Hp\source\repos\otopark otomasyonu\otopark otomasyonu\obj\Debug\otopark_otomasyonu.frmMarka.resources
+C:\Users\Hp\source\repos\otopark otomasyonu\otopark otomasyonu\obj\Debug\otopark_otomasyonu.frmSeri.resources
+C:\Users\Hp\OneDrive\Desktop\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark otomasyonu.csproj.AssemblyReference.cache
+C:\Users\Hp\OneDrive\Desktop\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark otomasyonu.exe
+C:\Users\Hp\OneDrive\Desktop\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark otomasyonu.pdb
+F:\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark otomasyonu.csproj.AssemblyReference.cache
+F:\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark otomasyonu.exe
+F:\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark otomasyonu.pdb
+E:\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark otomasyonu.csprojAssemblyReference.cache
+E:\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark otomasyonu.exe
+E:\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark otomasyonu.pdb
+E:\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark otomasyonu.csproj.AssemblyReference.cache
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark otomasyonu.csproj.AssemblyReference.cache
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark otomasyonu.exe
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark otomasyonu.pdb
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark_otomasyonu.Form1.resources
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark_otomasyonu.frmAracOtoparkCikisSayfasi.resources
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark_otomasyonu.frmAraçOtoparkKaydı.resources
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark_otomasyonu.frmAraçOtoparkYerleri.resources
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark_otomasyonu.frmAraçOtoparkÇıkışı.resources
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark_otomasyonu.frmMarka.resources
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark_otomasyonu.frmSeri.resources
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark_otomasyonu.Properties.Resources.resources
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark otomasyonu.csproj.GenerateResource.cache
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark otomasyonu.csproj.CoreCompileInputs.cache
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\bin\Debug\otopark otomasyonu.exe.config
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\bin\Debug\otopark otomasyonu.exe
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\bin\Debug\otopark otomasyonu.pdb
+C:\Users\Hp\OneDrive\Desktop\USB\otopark_otomasyonu_2\otopark otomasyonu\obj\Debug\otopark_otomasyonu.Satis_Listeleme.resources
