@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AydınUsta</title>
+  <link rel="icon" href="yemek fotoları/logo2.png"> <!--Burada Siteye İcon ekledim-->
+  <link rel="stylesheet" href="anasayfa.css">
+</head>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+
+<body>
+  
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="hamburger" onclick="menuAc()"> <!--Burası Hamburger menü Kısmı-->
+  ☰
+</div>
+
+<nav id="menu">
+  <a href=""><img src="yemek fotoları/logo2.png" alt="logo" width="60px" height="60px"></a>
+  <hr>
+  <a href="">Anasayfa</a>
+  <hr>
+  <a href="ürünlerimiz.html">Tüm Ürünlerimiz</a>
+  <hr>
+  <a href="#">İletişim İçin Numaraya Tıklayın<span id="phone" class="phone" role="button" tabindex="0" aria-label="Telefon numarasını kopyala">
+      0532 000 00 00
+    </span></a>
+</nav>
+
+<script>
+function menuAc() {
+  document.getElementById("menu").classList.toggle("aktif");
+}
+</script>
+
+</body>
+</html>
+
+  
+  <div class="header"> <!--Header Kısmı-->
+    
+
+    <a href="">
+      <img src="yemek fotoları/logo2.png" class="logo">
+    </a>
+    <a href="ürünlerimiz.html" class="urunler"> <!-- BURAYA ÜRÜNLERİMİZ KISMI YAPILACAK -->
+      <img src="yemek fotoları/urunlerimiz.png" class="urunlerimiz">
+    </a>
+
+    <img src="yemek fotoları/hosgeldiniz.png" class="hosgeldiniz">
+
+
+    <!--BURADAN SONRASI NUMARA KOPYALAMA-->
+    
+    <span id="phone" class="phone" role="button" tabindex="0" aria-label="Telefon numarasını kopyala">
+      0532 000 00 00
+    </span>
+    <span id="feedback" class="hint" aria-live="polite"></span>
+
+    <script>
+      const number = "05320000000"; // panoya kopyalanacak rakamsal numara (boşluksuz)
+      const el = document.getElementById("phone");
+      const fb = document.getElementById("feedback");
+
+      async function copyText(text) {
+        // modern yol
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          try {
+            await navigator.clipboard.writeText(text);
+            return true;
+          } catch (e) {
+            // izin veya başka hata -> fallback denenecek
+          }
+        }
+        // fallback: geçici textarea + execCommand
+        try {
+          const ta = document.createElement("textarea");
+          ta.value = text;
+          // mobilde görünmemesi ve seçilebilir olması için stiller
+          ta.style.position = "fixed";
+          ta.style.left = "-9999px";
+          document.body.appendChild(ta);
+          ta.select();
+          const ok = document.execCommand("copy");
+          document.body.removeChild(ta);
+          return ok;
+        } catch (e) {
+          return false;
+        }
+      }
+
+      function showFeedback(message, timeout = 1500) {
+        fb.textContent = message;
+        setTimeout(() => { fb.textContent = ""; }, timeout);
+      }
+
+      async function handleCopy() {
+        const ok = await copyText(number);
+        if (ok) showFeedback("Kopyalandı");
+        else showFeedback("Kopyalama başarısız. Tarayıcı izin veriyor mu?");
+      }
+
+      // tıklama ve klavye (enter/space) desteği
+      el.addEventListener("click", handleCopy);
+      el.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          handleCopy();
+        }
+      });
+    </script>
+
+    <!--NUMARA KOPYALAMA KISMI BİTTİ-->
+    <img src="yemek fotoları/sube.png" class="sube">
+  </div>
+
+  <div class="slider"> <!--Burası kayan ekran için olan slider kısmı-->
+    <figure>
+
+
+      <div class="slide">
+        <h1>.</h1>
+        <img src="yemek fotoları/panogiris.png">
+      </div>
+
+
+      <div class="slide">
+        <h1>.</h1>
+        <img src="yemek fotoları/pano1.png">
+      </div>
+
+
+      <div class="slide">
+        <h1>.</h1>
+        <img src="yemek fotoları/pano2.png">
+      </div>
+
+
+      <div class="slide">
+        <h1>.</h1>
+        <img src="yemek fotoları/pano3.png">
+      </div>
+
+
+    </figure>
+  </div>
+  <br>
+  <br>
+  <hr>
+  <h1>
+    <center><strong>FAVORİ LEZZETLER</strong></center>
+  </h1>
+  <br>
+  <hr>
+
+
+
+  <div class="favorilezzetler"> <!--Burada 4 adet favori lezzet var restorantın en çok tercih edilen yemekleri-->
+    <div class="lezzet1">
+      <img src="yemek fotoları/ızgara köfte.jpeg" alt="ızgara köfte">
+      <h4>Izgara Köfte</h4>
+      <p>200 Gram <br><strong> 350 TL </strong><br> Yanında patates kızartması bedava !</p>
+      <button class="butonlezzet">Sipariş Ver</button>
+    </div>
+
+
+    <div class="lezzet2">
+      <img src="yemek fotoları/adanaporsiyon.jpeg" alt="Adana Porsiyon">
+      <h4>Adana Porsiyon</h4>
+      <p>180 Gram <br><strong> 260 TL </strong><br>porsiyona bulgur pilavıda dahildir bilginize !</p>
+      <button class="butonlezzet">Sipariş Ver</button>
+    </div>
+
+
+
+    <div class="lezzet3">
+      <img src="yemek fotoları/Mercimek Çorbası.jpeg" alt="Mercimek Çorbası">
+      <h4>Mercimek Çorbası</h4>
+      <p>300 Gram <br><strong> 80 TL </strong><br>Yanında istediğiniz kadar ekmek alabilirsiniz !</p>
+      <button class="butonlezzet">Sipariş Ver</button>
+    </div>
+
+    <div class="lezzet4">
+      <img src="yemek fotoları/sivasim.jpeg" alt="Sivas Etli Ekmeği">
+      <h4>Sivas Etli Ekmeği</h4>
+      <p>300 Gram <br><strong> 120 TL </strong><br>Sivas Etli Ekmeği önerimizdir !</p>
+      <button class="butonlezzet">Sipariş Ver</button>
+    </div>
+
+  </div>
+
+  <br>
+  <br>
+  <hr>
+  <h1>
+    <center><strong>Kategoriler</strong></center>
+  </h1>
+  <br>
+  <hr>
+
+
+
+  <div class="Kategoriler"> <!--Burası Kategoriler Kısmı restorandaki ürünlerin kategorisi burada-->
+
+    <a href="IzgaraÜrünler.html" class="kategoria"><div class="kategoridiv">
+      <img src="yemek fotoları/ızgara ürünler.jpeg" alt="Izgara Lezzetleri">
+      <h2><strong>Izgara Lezzetleri</strong></h2>
+    </div>
+  </a>
+    
+
+    <a href="ÇorbaveÇerez.html" class="kategoria"><div class="kategoridiv">
+      <img src="yemek fotoları/cıtırlezzet.jpeg" alt="Çorba ve Çerez">
+      <h2><strong>Çorba ve Çerez</strong></h2>
+    </div>
+  </a>
+
+    <a href="FırınLezzetleri.html" class="kategoria"><div class="kategoridiv">
+      <img src="yemek fotoları/fırınlezzetleri.jpeg" alt="Fırın Lezzetleri">
+      <h2><strong>Fırın Lezzetleri</strong></h2>
+    </div>
+  </a>
+
+    <a href="SalataveMeze.html" class="kategoria"><div class="kategoridiv">
+      <img src="yemek fotoları/salatavemeze.jpeg" alt="Salata ve Meze">
+      <h2><strong>Salata ve Meze</strong></h2>
+    </div>
+  </a>
+
+    <a href="Tatlıveİçecek.html" class="kategoria"><div class="kategoridiv">
+      <img src="yemek fotoları/indir.jpeg" alt="Tatlı ve İçecek">
+      <h2><strong>Tatlı ve İçecek</strong></h2>
+    </div>
+  </a>
+
+
+
+  </div>
+  <br>
+  <hr>
+  <br>
+  <hr>
+  <br>
+
+  <div class="alt-bilgi"> <!--Burası Alt kısım e-posta falan-->
+    <div class="bolum">
+        <h3>Hakkımızda</h3>
+        <p>
+            Şirketimiz 2013'den beri sektörde hizmet vermektedir. Temel amacımız müşteri memnuniyeti ve sürdürülebilir kalitedir.
+        </p>
+    </div>
+
+    <div class="bolum">
+        <h3>İletişim</h3>
+        <ul>
+            <li>Telefon: +90 533 020 05 71</li>
+            <li>E-posta: iletisim@AydinUsta</li>
+            <li>Adres: Cad.712 No:7 </li>
+        </ul>
+    </div>
+    
+    <div class="telif">
+        © 2025 Aydın Ustanın Mekanı. Tüm Hakları Saklıdır.
+    </div>
+</div> <!--BURADAN SONRASINI ANLATMAYA GEREK YOK FAZLA ZAMAN ALIR-->
+
+
+
+</body>
+
+</html>
